@@ -1,2 +1,3 @@
 User-agent: *
 Allow: /
+Sitemap: https://tnswjd0740.github.io/sitemap.xml
